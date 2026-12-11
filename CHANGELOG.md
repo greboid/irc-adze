@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2 - 2026-12-11
+
+- Added support for private announcements
+- Webhook requests now use proto getters for payload construction
+
 ## 1.0.1 - 2026-10-24
 
 - Build with Go 1.27.3, fixing vulnerabilities in the standard library,
